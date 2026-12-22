@@ -6,7 +6,7 @@ Trabalho como Assistente de Sistemas, com suporte aos ERPs Domínio e TOTVS RM, 
 
 ### 🚀 Projeto atual
 
-*Sistema de Gestão de Estoque* (em desenvolvimento)
+*Sistema de Gestão de Estoque* (em desenvolvimento) <br>
 API com Java, Spring Boot, JPA e PostgreSQL.
 
 ### 📌 Próximos projetos
