@@ -26,4 +26,4 @@ API com Java, Spring Boot, JPA e PostgreSQL.
 
 ### 📫 Contato
 
-<a href="[www.linkedin.com/in/kauã-satrianyfernandes](https://www.linkedin.com/in/kau%C3%A3-satrianyfernandes/)" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="www.linkedin.com/in/kauã-satrianyfernandes" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
