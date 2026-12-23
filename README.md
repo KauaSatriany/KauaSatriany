@@ -1,29 +1,62 @@
-## Olá, eu sou o Kauã Satriany 👋
+# Olá! Eu sou o Kauã Satriany 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em *back-end Java* e *SQL*.
+💻 Estudante de Análise e Desenvolvimento de Sistemas, com foco em **Desenvolvimento Back-end Java**.
 
-Trabalho como Assistente de Sistemas, com suporte aos ERPs Domínio e TOTVS RM, e tenho experiência em rotinas fiscais e financeiras.
+Atualmente, estou desenvolvendo meus conhecimentos em Java, Spring Boot, SQL e construção de APIs REST, aplicando os conceitos estudados em projetos práticos.
 
-### 🚀 Projeto atual
+Tenho experiência profissional como Assistente de Sistemas, trabalhando com os ERPs Domínio e TOTVS RM, além de experiência em processos fiscais e financeiros.
 
-*Sistema de Gestão de Estoque* (em desenvolvimento) <br>
-API com Java, Spring Boot, JPA e PostgreSQL.
+## 🚀 Projeto atual
 
-### 📌 Próximos projetos
+### StockFlow API — Em desenvolvimento
 
-- Autenticação com Spring Security, JWT e BCrypt
-- Importação e conciliação financeira com Java, PostgreSQL, CSV/Excel e Streams
+API REST para gerenciamento de produtos e movimentações de estoque.
 
-### 🛠️ Tecnologias que uso e estou aprendendo
+**Tecnologias do projeto:**
+- Java
+- Spring Boot
+- Spring Data JPA
+- PostgreSQL
 
-<div>
-  <img alt="Java" title="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img alt="Spring" title="Spring" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
-  <img alt="PostgreSQL" title="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-  <img alt="C#" title="C#" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img alt="Git" title="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-</div>
+## 📚 Próximos projetos
 
-### 📫 Contato
+- API de autenticação e gerenciamento de usuários com Spring Security, JWT e BCrypt.
+- Sistema de importação e validação de dados financeiros utilizando Java e PostgreSQL.
 
-<a href="https://www.linkedin.com/in/kau%C3%A3-satrianyfernandes" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+## 🛠️ Tecnologias e conhecimentos
+
+**Linguagens**
+- Java
+- C#
+- SQL
+
+**Back-end**
+- Spring Boot
+- APIs REST
+- Programação Orientada a Objetos (POO)
+
+**Banco de dados**
+- PostgreSQL
+- SQL (CRUD e JOIN)
+
+**Ferramentas**
+- Git
+- GitHub
+- Visual Studio
+
+## 👨‍💻 Experiência profissional
+
+- Suporte e parametrização de sistemas ERP.
+- Sistemas Domínio e TOTVS RM.
+- Validação e integridade de dados.
+- Processos fiscais e financeiros.
+
+## 📫 Contato
+
+- LinkedIn: https://www.linkedin.com/in/kauã-satrianyfernandes
+- GitHub: https://github.com/KauaSatriany
+- E-mail: kauasatriany@gmail.com
+
+---
+
+*Em constante aprendizado e evolução no desenvolvimento de software.*
